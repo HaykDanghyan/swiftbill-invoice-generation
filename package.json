@@ -1,0 +1,26 @@
+{
+  "name": "swiftbill-api",
+  "version": "1.1.0",
+  "description": "SwiftBill backend — clients, invoices, Stripe payments, SMS/email delivery, and status tracking",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "migrate": "node scripts/migrate-json-to-mysql.js",
+    "expose": "npx --yes cloudflared tunnel --url http://localhost:3500"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "multer": "^2.2.0",
+    "mysql2": "^3.22.5",
+    "nodemailer": "^9.0.1",
+    "openai": "^6.45.0",
+    "stripe": "^17.0.0",
+    "twilio": "^5.3.0"
+  }
+}
